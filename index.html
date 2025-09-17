@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta Online - Restaurante</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+<header>
+
+    <div class="header-container">
+        <img src="tere-Photoroom-Photoroom.png" alt="La Tabla de Tere" class="logo">
+        <div class="header-text">
+            <h1>La Tabla de Tere</h1>
+            <p>PARRILLA & MÁS</p>
+    </div>
+    <video id="background-video" autoplay muted loop playsinline class="header-video">
+        <source src="videoplayback.mp4" type="video/mp4">
+    </video>
+</header>
+    <div class="dropdown">
+        <button class="dropdown-button">Filtrar Categorías</button>
+        <div class="dropdown-content">
+            <a href="#" class="filter-btn" data-category="entradas">Entradas</a>
+            <a href="#" class="filter-btn" data-category="carnes a la parrilla">Carnes Angus-Feedlot</a>
+            <a href="#" class="filter-btn" data-category="Acompañamientos">Acompañamientos</a>
+            <a href="#" class="filter-btn" data-category="Tablas de parrilla">Tablas de parrilla</a>
+            <a href="#" class="filter-btn" data-category="Milanesas gourmet">Milanesas gourmet</a>
+            <a href="#" class="filter-btn" data-category="Cocina casera">Cocina casera</a>
+            <a href="#" class="filter-btn" data-category="bebidas">Bebidas</a>
+            <a href="#" class="filter-btn" data-category="postres">Postres</a>
+            <a href="#" class="filter-btn" data-category="Santa Burger">Santa Burger</a>
+
+        </div>
+    </div>
+
+    <main class="menu">
+        <!-- Santa Burger -->
+         <div class="menu-item" data-category="Santa Burger">
+            <img class="menu-image" src="burger.jpg" alt="Oh my God">
+            <h3>Oh my God</h3>
+            <p>Tomate fresco, mozzarella, albahaca y aceite de oliva.</p>
+            <span class="price">1.0 $8.00</span>
+            <span class="price">2.0 $8.00</span> <span class="price">3.0 $8.00</span>
+        </div>
+        <div class="menu-item" data-category="Santa Burger">
+            <img class="menu-image" src="burger.jpg" alt="Mi ciela">
+            <h3>Mi ciela</h3>
+            <p>Jamón, Muzza, Lechuga, Tomate, Zanahoria, Repollo.</p>
+            <span class="price">1.0 $8.00</span>
+            <span class="price">2.0 $8.00</span> <span class="price">3.0 $8.00</span>
+        </div>
+        <div class="menu-item" data-category="Santa Burger">
+            <img class="menu-image" img src="burger.jpg" alt="Diabla">
+            <h3>Diabla</h3>
+            <p>Tomate fresco, mozzarella, albahaca y aceite de oliva.</p>
+            <span class="price">1.0 $8.00</span>
+            <span class="price">2.0 $8.00</span> <span class="price">3.0 $8.00</span>
+        </div>
+        <div class="menu-item" data-category="Santa Burger">
+            <img class="menu-image" img src="burger.jpg" alt="Pecadora">
+            <h3>Pecadora</h3>
+            <p>Tomate fresco, mozzarella, albahaca y aceite de oliva.</p>
+            <span class="price">1.0 $8.00</span>
+            <span class="price">2.0 $8.00</span> <span class="price">3.0 $8.00</span>
+        </div>
+        <div class="menu-item" data-category="Santa Burger">
+            <img class="menu-image" img src="burger.jpg" alt="Santito">
+            <h3>Santito menú infantil</h3>
+            <p>Tomate fresco, mozzarella, albahaca y aceite de oliva.</p>
+            <span class="price">1.0 $8.00</span>
+        </div>
+        <!-- Entradas -->
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada1.jpg" alt="Chorizo extra cativelli">
+            <h3>Chorizo</h3>
+            <p></p>
+            <span class="price">$230</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Cantimpalo">
+            <h3>Cantimpalo</h3>
+            <p></p>
+            <span class="price">$310</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Morcilla">
+            <h3>Morcilla</h3>
+            <p></p>
+            <span class="price">$310</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Molleja">
+            <h3>Molleja</h3>
+            <p></p>
+            <span class="price">$445</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Chinchulines">
+            <h3>Chinchulines</h3>
+            <p></p>
+            <span class="price">$290</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Riñones de cordero">
+            <h3>Riñones de cordero</h3>
+            <p></p>
+            <span class="price">$320</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Queso Provolone">
+            <h3>Queso provolone</h3>
+            <p></p>
+            <span class="price">$390</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Provolone La tabla">
+            <h3>Provolone La tabla</h3>
+            <p></p>
+            <span class="price">$460</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Morrón relleno">
+            <h3>Morrón relleno</h3>
+            <p></p>
+            <span class="price">$460</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Picada de achuras">
+            <h3>Picada de achuras</h3>
+            <p>riñones de cordero, chichulines, mollejas, chorizo, provolone.</p>
+            <span class="price">$990</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Papas fritas">
+            <h3>Papas Fritas</h3>
+            <p>c/cheddar o champi</p>
+            <span class="price">$440</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Aros de cebolla">
+            <h3>Aros de cebolla</h3>
+            <p>c/barbacoa</p>
+            <span class="price">$430</span>
+        </div>
+        <div class="menu-item" data-category="entradas">
+            <img src="entrada2.jpg" alt="Boniato frito">
+            <h3>Boniato frito</h3>
+            <p>& salsa alioli</p>
+            <span class="price">$430</span>
+        </div>
+        <!-- Carnes Angus-Feedlot -->
+        <div class="menu-item" data-category="carnes a la parrilla">
+            <img src="principal1.jpg" alt="Asado de tira">
+            <h3>Asado de tira</h3>
+            <p></p>
+            <span class="price">$740</span>
+        </div>
+        <div class="menu-item" data-category="carnes a la parrilla">
+            <img src="principal1.jpg" alt="Vacío">
+            <h3>Vacío</h3>
+            <p></p>
+            <span class="price">$680</span>
+        </div>
+        <div class="menu-item" data-category="carnes a la parrilla">
+            <img src="principal1.jpg" alt="Entraña">
+            <h3>Entraña</h3>
+            <p></p>
+            <span class="price">$676</span>
+        </div>
+        <div class="menu-item" data-category="carnes a la parrilla">
+            <img src="principal1.jpg" alt="Bife ancho">
+            <h3>Bife ancho</h3>
+            <p></p>
+            <span class="price">$720</span>
+        </div>
+        <div class="menu-item" data-category="carnes a la parrilla">
+            <img src="principal1.jpg" alt="Chuletón">
+            <h3>Chuletón</h3>
+            <p>Master Beef XL</p>
+            <span class="price">$1420</span>
+        </div>
+        <div class="menu-item" data-category="carnes a la parrilla">
+            <img src="principal1.jpg" alt="Matambrito de cerdo">
+            <h3>Matambrito de cerdo</h3>
+            <p></p>
+            <span class="price">$595</span>
+        </div>
+        <div class="menu-item" data-category="carnes a la parrilla">
+            <img src="principal1.jpg" alt="Pulpa de bondiola">
+            <h3>Pulpa de bondiola</h3>
+            <p></p>
+            <span class="price">$580</span>
+        </div>
+        <div class="menu-item" data-category="carnes a la parrilla">
+            <img src="principal1.jpg" alt="Muslo deshuesado">
+            <h3>Muslo deshuesado</h3>
+            <p></p>
+            <span class="price">$580</span>
+        </div>
+        <div class="menu-item" data-category="carnes a la parrilla">
+            <img src="principal1.jpg" alt="Pechuga deshuesada">
+            <h3>Pechuga deshuesada</h3>
+            <p></p>
+            <span class="price">$590</span>
+        </div>
+        <div class="menu-item" data-category="carnes a la parrilla">
+            <img src="principal1.jpg" alt="Pollo a la crema de ajo">
+            <h3>Pollo a la crema de ajo</h3>
+            <p></p>
+            <span class="price">$670</span>
+        </div>
+        <!-- Acompañamientos -->
+         <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Papa al plomo">
+            <h3>Papa al plomo</h3>
+            <p>c/manteca</p>
+            <span class="price">$235</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Papa al plomo">
+            <h3>Papa al plomo</h3>
+            <p>c/roquefort</p>
+            <span class="price">$265</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Boniato al plomo">
+            <h3>Boniato al plomo</h3>
+            <p>c/manteca</p>
+            <span class="price">$245</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Boniato al plomo">
+            <h3>Boniato al plomo</h3>
+            <p>Glaseado</p>
+            <span class="price">$265</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Boniato glaseado">
+            <h3>Boniato glaseado</h3>
+            <p>c/salsa 4 quesos</p>
+            <span class="price">$330</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Verduras asadas">
+            <h3>Verduras asadas</h3>
+            <p>De estación</p>
+            <span class="price">$380</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Papas fritas">
+            <h3>Papas fritas</h3>
+            <p></p>
+            <span class="price">$245</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Papas fritas">
+            <h3>Papas fritas</h3>
+            <p>c/cheddar o champi</p>
+            <span class="price">$395</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Papas Rústicas">
+            <h3>Papas Rústicas</h3>
+            <p></p>
+            <span class="price">$265</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Pure de papas">
+            <h3>Pure de papas</h3>
+            <p>Casero</p>
+            <span class="price">$220</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Pure de calabaza">
+            <h3>Pure de calabaza</h3>
+            <p>Casero</p>
+            <span class="price">$240</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Ensalada mixta">
+            <h3>Ensalada mixta</h3>
+            <p></p>
+            <span class="price">$265</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Ensalada Completa">
+            <h3>Ensalada completa</h3>
+            <p></p>
+            <span class="price">$390</span>
+        </div>
+        <div class="menu-item" data-category="Acompañamientos">
+            <img src="principal1.jpg" alt="Mix de verduras">
+            <h3>Mix de verduras</h3>
+            <p></p>
+            <span class="price">$335</span>
+        </div>
+        <!-- Tablas de parrilla -->
+         <div class="menu-item" data-category="Tablas de parrilla">
+            <img src="Tabla mix.jpg" alt="Tabla mix">
+            <h3>Tabla mix (2 personas)</h3>
+            <p>Chorizo, provolone, entraña, bife ancho, pollo deshuesado
+                y dos guarniciones
+            </p>
+            <span class="price">$1770</span>
+        </div>
+        <!-- Tablas de parrilla -->
+         <div class="menu-item" data-category="Tablas de parrilla">
+            <img src="Tabla de Tere.jpg" alt="Tabla de Tere">
+            <h3>Tabla de Tere (2 personas)</h3>
+            <p>Entraña, bife ancho, vacío y matambrito de cerdo
+                y dos guarniciones
+            </p>
+            <span class="price">$1740</span>
+        </div>
+         <div class="menu-item" data-category="Tablas de parrilla">
+            <img src="tabla lomas.jpg" alt="Tabla lomas">
+            <h3>Tabla Lomas (2 personas)</h3>
+            <p>Arañita, bondiola, matambrito de cerdo, pollo deshuesado
+                y dos guarniciones
+            </p>
+            <span class="price">$1575</span>
+        </div>
+        <div class="menu-item" data-category="Tablas de parrilla">
+            <img src="Braserolatabla.jpg" alt="Brasero la tabla">
+            <h3>Brasero la tabla (3 personas)</h3>
+            <p>asado, pulpa,cerdo, pollo, morcilla, chorizo, morrón a las brasas,
+            boniato y papa al plomo con manteca, ensalada mixta</p>
+            <span class="price">$2490</span>
+        </div>
+        <div class="menu-item" data-category="Tablas de parrilla">
+            <img src="Guarniciones.jpg" alt="Guarniciones">
+            <h3>Guarniciones</h3>
+            <p>Papas fritas, mixta, boniato frito, puré de papa o calabaza</p>
+            <span class="price"></span>
+        </div>
+        <!-- Milanesas gourmet -->
+         <div class="menu-item" data-category="Milanesas gourmet">
+            <img src="Entrecot.jpg" alt="Milanesa de entrecot">
+            <h3>Milanesa de entrecot</h3>
+            <p></p>
+            <span class="price">P1 $580</span> <span class="price"> P2 $990</span>
+        </div>
+        <div class="menu-item" data-category="Milanesas gourmet">
+            <img src="Milanesa.jpg" alt="Milanesa a caballo">
+            <h3>Milanesa a caballo</h3>
+            <p></p>
+            <span class="price">P1 $670</span> <span class="price">P2 $1150</span>
+        </div>
+        <div class="menu-item" data-category="Milanesas gourmet">
+            <img src="Criolla.jpg" alt="Milanesa criolla">
+            <h3>Milanesa criolla</h3>
+            <p></p>
+            <span class="price">P1 $730</span> <span class="price">P2 $1290</span>
+        </div>
+        <div class="menu-item" data-category="Milanesas gourmet">
+            <img src="Milanesa.jpg" alt="Milanesa napolitana">
+            <h3>Milanesa napolitana</h3>
+            <p></p>
+            <span class="price">P1 $760</span> <span class="price">P2 $1320</span>
+        </div>
+        <div class="menu-item" data-category="Milanesas gourmet">
+            <img src="Champi.jpg" alt="Milanesa champiñon">
+            <h3>Milanesa champiñon</h3>
+            <p></p>
+            <span class="price">P1 $730</span> <span class="price">P2 $1290</span>
+        </div>
+        <div class="menu-item" data-category="Milanesas gourmet">
+            <img src="Milanesa.jpg" alt="Milanesa cheddar y panceta">
+            <h3>Milanesa cheddar y panceta</h3>
+            <p></p>
+            <span class="price">P1 $760</span> <span class="price">P2 $1290</span>
+        </div>
+        <div class="menu-item" data-category="Milanesas gourmet">
+            <img src="Milanesa.jpg" alt="Milanesa con 4 quesos">
+            <h3>Milanesa con 4 quesos</h3>
+            <p></p>
+            <span class="price">P1 $730</span> <span class="price">P2 $1290</span>
+        </div>
+        <div class="menu-item" data-category="Milanesas gourmet">
+            <img src="Milanesa.jpg" alt="Milanesa La tabla">
+            <h3>Milanesa La Tabla</h3>
+            <p></p>
+            <span class="price">P1 $730</span> <span class="price">P2 $1290</span>
+        </div>
+        <!-- Cocina casera -->
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Pesca del día">
+            <h3>Pesca del día</h3>
+            <p>c/guarnición</p>
+            <span class="price">$740</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Risotto del día">
+            <h3>Risoto del día</h3>
+            <p></p>
+            <span class="price">$690</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Tortilla de papa">
+            <h3>Tortilla de papa</h3>
+            <p>c/ensalada</p>
+            <span class="price">$530</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Verduras al wok">
+            <h3>Verduras al wok</h3>
+            <p></p>
+            <span class="price">$510</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Revuelto de gramajo">
+            <h3>Revuelto de gramajo</h3>
+            <p></p>
+            <span class="price">$580</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Sorrentinos">
+            <h3>Sorrentinos</h3>
+            <p>Jamón y queso</p>
+            <span class="price">$620</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Raviolones de espinaca">
+            <h3>Raviolones de espinaca</h3>
+            <p>Salsa: bolognesa, caruso, champiñon, fileto, puerro, cuatro quesos.</p>
+            <span class="price">$610</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Raviolones">
+            <h3>Raviolones de boniato & jengibre</h3>
+            <p>Salsa: bolognesa, caruso, champiñon, fileto, puerro, cuatro quesos.</p>
+            <span class="price">$610</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Raviolones">
+            <h3>Raviolones de calabaza & queso</h3>
+            <p>Salsa: bolognesa, caruso, champiñon, fileto, puerro, cuatro quesos.</p>
+            <span class="price">$610</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Spaguetti con salsa">
+            <h3>Spaguetti con salsa</h3>
+            <p>Salsa: bolognesa, caruso, champiñon, fileto, puerro, cuatro quesos.</p>
+            <span class="price">$530</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Spaguetti al wok">
+            <h3>Spaguetti al wok</h3>
+            <p>Salsa: bolognesa, caruso, champiñon, fileto, puerro, cuatro quesos.</p>
+            <span class="price">$585</span>
+        </div>
+        <div class="menu-item" data-category="Cocina casera">
+            <img src="bebida1.jpg" alt="Pasta del día">
+            <h3>Pasta del día</h3>
+            <p>Salsa: bolognesa, caruso, champiñon, fileto, puerro, cuatro quesos.</p>
+            <span class="price">$660</span>
+        </div>
+        <!-- Bebidas -->
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida1.jpg" alt="Refresco">
+            <h3>Refresco</h3>
+            <p>de vidrio linea coca cola 1L</p>
+            <span class="price">$235</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Refresco">
+            <h3>Refresco</h3>
+            <p>linea coca cola 600cc</p>
+            <span class="price">$135</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Jugo natural">
+            <h3>Jugo natural</h3>
+            <p>de naranja 500ml</p>
+            <span class="price">$160</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Agua mineral">
+            <h3>Agua mineral</h3>
+            <p>linea coca cola 600cc</p>
+            <span class="price">$100</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Jarra de jugo">
+            <h3>Jarra de jugo natural</h3>
+            <p>de naranja 1L</p>
+            <span class="price">$290</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Limonada">
+            <h3>Limonada</h3>
+            <p>500cc</p>
+            <span class="price">$160</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Jarra de limonada">
+            <h3>Jarra de limonada</h3>
+            <p></p>
+            <span class="price">$290</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Cerveza">
+            <h3>Cerveza patricia 1L</h3>
+            <p></p>
+            <span class="price">$310</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Cerveza zillertal">
+            <h3>Cerveza Zillertal 1L</h3>
+            <p></p>
+            <span class="price">$310</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Cerveza stella artois">
+            <h3>Cerveza Stella Arotois 1L</h3>
+            <p></p>
+            <span class="price">$320</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Cerveza Patagonia">
+            <h3>Cerveza Patagonia 730ml</h3>
+            <p></p>
+            <span class="price">$330</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Cerveza Corona">
+            <h3>Cerveza Corona 355ml</h3>
+            <p></p>
+            <span class="price">$195</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Cerveza Hoegaardn">
+            <h3>Cerveza Hoegaardn 355ml</h3>
+            <p>Sin alcohol</p>
+            <span class="price">$195</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Johnnie Walker red">
+            <h3>Johnnie walker Red</h3>
+            <p></p>
+            <span class="price">$195</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Johnnie Walker Black">
+            <h3>Johnnie Walker Black</h3>
+            <p></p>
+            <span class="price">$260</span>
+        </div><div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Sir Edwards">
+            <h3>Sir Edwards</h3>
+            <p></p>
+            <span class="price">$170</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Fernet">
+            <h3>Fernet con coca</h3>
+            <p>Branca</p>
+            <span class="price">$245</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Gin Tonic">
+            <h3>Gin Tonic</h3>
+            <p></p>
+            <span class="price">$255</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Cuba libre">
+            <h3>Cuba libre</h3>
+            <p></p>
+            <span class="price">$235</span>
+        </div>
+        <div class="menu-item" data-category="bebidas">
+            <img src="bebida2.jpg" alt="Daikiri">
+            <h3>Daikiri</h3>
+            <p></p>
+            <span class="price">$285</span>
+        </div>
+        <!-- Postres -->
+        <div class="menu-item" data-category="postres">
+            <img class="menu-image" img src="Cheescake.jpg" alt="Cheescake">
+            <h3>Cheescake</h3>
+            <p>De chocolate blanco con salsa
+                de frutos rojos
+            </p>
+            <span class="price">$320</span>
+        </div>
+        <div class="menu-item" data-category="postres">
+            <img class="menu-image" img src="Flancasero.jpg" alt="Flan casero">
+            <h3>Flan casero</h3>
+            <p></p>
+            <span class="price">$265</span>
+        </div>
+        <div class="menu-item" data-category="postres">
+            <img class="menu-image" img src="Cremacatalana.jpg" alt="Crema catalana">
+            <h3>Crema catalana</h3>
+            <p></p>
+            <span class="price">$290</span>
+        </div>
+        <div class="menu-item" data-category="postres">
+            <img class="menu-image" img src="Chaja.jpg" alt="Chaja La Tabla">
+            <h3>Chaja La Tabla</h3>
+            <p></p>
+            <span class="price">$350</span>
+        </div>
+        <div class="menu-item" data-category="postres">
+            <img src="postre1.jpg" alt="Almibares de estación">
+            <h3>Almibares de estación</h3>
+            <p></p>
+            <span class="price">$260</span>
+        </div>
+        <div class="menu-item" data-category="postres">
+            <img src="postre1.jpg" alt="Almibares de estación">
+            <h3>Almibares de estación con helado</h3>
+            <p></p>
+            <span class="price">$290</span>
+        </div>
+        <div class="menu-item" data-category="postres">
+            <img src="postre1.jpg" alt="Helado">
+            <h3>Helado</h3>
+            <p></p>
+            <span class="price">$230</span>
+        </div>
+        <div class="menu-item" data-category="postres">
+            <img src="postre1.jpg" alt="Brownie con helado">
+            <h3>Brownie con helado</h3>
+            <p></p>
+            <span class="price">$235</span>
+
+    </main>
+
+        </div>
+            <div class="photo-container">
+            <img src="Parrilla.jpg" alt="Parrilla">
+            <img src="patio.jpg" alt="Patio">
+            <img src="Salon.jpg" alt="Salon">
+            <img src="Salon1.jpg" alt="Salon1">
+            <img src="Salon2.jpg" alt="Salon2">
+            <img src="Salon3.jpg" alt="Salon3">
+            <img src="mesa.jpg" alt="mesa">
+            <img src="Limonada.jpg" alt="Limonada">
+        </div>
+
+    <footer>
+        <p>La Tabla de Tere - Todos los derechos reservados © 2025</p>
+    
+    </footer>
+
+    <script src="script.js">
+        document.addEventListener('DOMContentLoaded', () => {
+    const images = document.querySelectorAll('.menu-image');
+    
+    images.forEach(image => {
+        image.addEventListener('mouseover', () => {
+            image.classList.add('zoom'); // Agrega la clase para el efecto
+        });
+        
+        image.addEventListener('mouseout', () => {
+            image.classList.remove('zoom'); // Quita la clase al salir
+        });
+    });
+});
+    </script>
+    <script>
+        // Selecciona todos los botones de filtro
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const items = document.querySelectorAll('.item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault(); // Evita que el enlace recargue la página
+                const category = button.click('data-category');
+
+                // Muestra u oculta ítems según la categoría
+                items.forEach(item => {
+                    if (category === 'all' || item.getAttribute('data-category') === category) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+    <script>
+        document.querySelectorAll('.dropdown-button').forEach(item => {
+  ['click', 'touchstart'].forEach(eventType => {
+    item.addEventListener(eventType, function (e) {
+      e.preventDefault();
+      const dropdown = this.closest('.dropdown');
+      const button = dropdown.querySelector('.dropdown-toggle');
+      
+      // Cerrar el dropdown
+      button.setAttribute('aria-expanded', 'false');
+      dropdown.classList.remove('show');
+      dropdown.querySelector('.dropdown-menu').classList.remove('show');
+      
+      // Filtrar
+      const category = this.getAttribute('data-category');
+      filterCategory(category);
+    });
+  });
+});
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const images = document.querySelectorAll('.photo-container img');
+            const animationDuration = 12; // Duración total por imagen (segundos)
+            const visibleDuration = animationDuration * 0.17; // Tiempo visible (4s)
+
+            if (images.length === 0) {
+                console.error('No se encontraron imágenes en .photo-container');
+                return;
+            }
+
+            images.forEach((img, index) => {
+                const delay = index * visibleDuration;
+                img.style.animationDelay = `${delay}s`;
+                console.log(`Imagen ${index + 1}: delay ${delay}s`);
+            });
+        });
+    </script>
+    <style>
+    /* Contenedor de imágenes */
+        .photo-container {
+            position: relative;
+            z-index: 10;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Estilo de las imágenes */
+        .photo-container img {
+            width: 320px;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+            position: absolute;
+            opacity: 0;
+            transform: translateX(100vw); /* Comienza fuera, derecha */
+            animation: slide 16s infinite; /* Animación de 16s por imagen */
+        }
+
+        /* Animación horizontal */
+        @keyframes slide {
+            0% {
+                transform: translateX(100vw); /* Desde derecha */
+                opacity: 0;
+            }
+            12.5% {
+                transform: translateX(0); /* Centro */
+                opacity: 1;
+                scale: 1.15; /* Aumenta ligeramente */
+            }
+            25% {
+                transform: translateX(0); /* Pausa en el centro */
+                opacity: 1;
+                scale: 1.15;
+            }
+            37.5% {
+                transform: translateX(-100vw); /* Sale hacia izquierda */
+                opacity: 0;
+            }
+            100% {
+                transform: translateX(-100vw); /* Permanece fuera */
+                opacity: 0;
+            }
+        }
+
+        /* Responsive para móviles */
+        @media (max-width: 600px) {
+            .photo-container img {
+                width: 200px;
+                height: 150px;
+            }
+        }
+
+        /* Pausar al pasar el cursor */
+        .photo-container img:hover {
+            animation-play-state: paused;
+        }
+    </style>
+    <a href="https://wa.me/+59895875567?text=Hola,%20quiero%20hacer%20un%20pedido." target="_blank" class="whatsapp-float">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+</body>
+</html>
